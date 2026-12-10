@@ -19,7 +19,7 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Graduando em **Sistemas de Informação** pela [UNIVALE](https://univale.br)
+- 🎓 Bacharel em **Sistemas de Informação** pela [UNIVALE](https://univale.br)
 - ⚙️ Foco em **backend e desenvolvimento Full Stack** com NestJS, Node.js, TypeScript, React e Prisma
 - 🧱 Experiência com APIs REST, autenticação JWT, controle de acesso, bancos relacionais, testes e Docker
 - 🔥 Criador e mantenedor do **NestForge**, um starter open source para aplicações NestJS
